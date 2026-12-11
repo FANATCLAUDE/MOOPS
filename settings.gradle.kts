@@ -11,5 +11,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "PugPet"
+rootProject.name = MOOPS"
 include(":app")
